@@ -1,19 +1,24 @@
-function AboutUs() {
+import React from "react";
+
+const AboutUs = () => {
   return (
-    <div className='about'>
-      <h2>About Paradise Nursery</h2>
+    <div className="about-us-container">
+      <h1>About Us</h1>
 
       <p>
-        Paradise Nursery is an online plant shop dedicated to
-        bringing beautiful indoor plants to your home.
+        Welcome to e-plantShopping, your trusted online store for beautiful and healthy plants.
       </p>
 
       <p>
-        We provide high quality plants with affordable prices
-        and excellent customer service.
+        Our mission is to bring nature closer to people by providing high-quality indoor and outdoor plants
+        at affordable prices.
+      </p>
+
+      <p>
+        We believe that plants make life better, greener, and healthier.
       </p>
     </div>
-  )
-}
+  );
+};
 
-export default AboutUs
+export default AboutUs;
